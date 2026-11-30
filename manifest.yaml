@@ -5,7 +5,7 @@
 schemaVersion: "1.0"
 connectors:
 
-  # 1.0.1 is active and 1.0.0 is deprecated, so a Template on 1.0.0 is offered the update to 1.0.1.
+  # Both releases are active, so the Version list on the card offers 1.0.0 and 1.0.1.
   - id: agentic-aws-bedrock
     name: "AWS Bedrock"
     kind: sdk
@@ -20,7 +20,7 @@ connectors:
           iddm: "8.1.0"
         readme: https://github.com/radiantlogicinc/connector-marketplace/blob/main/agentic-aws-bedrock/readme.md
       - version: "1.0.0"
-        status: deprecated
+        status: active
         buildPath: https://raw.githubusercontent.com/radiantlogicinc/connector-marketplace/main/agentic-aws-bedrock/builds/aws-bedrock-connector-1.0.0.jar
         sha256: 4278b38cf4a7de35fc9ae46179cadef61a8c86160b55be258a147c92bcf1ae51
         minimumVersions:
